@@ -1,8 +1,735 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-29T12:20:38Z",
+ "generatedAt": "2026-12-01T21:44:24Z",
  "since": "2026-10-03",
  "days": [
+  {
+   "date": "2026-12-01",
+   "permits": [
+    {
+     "id": "permit:ST-MZ-OZ/WNIOSEK/34666/2026",
+     "title": "Budowa — budynek mieszkalny jednorodzinny",
+     "kind": "decision",
+     "locality": "Święcice"
+    }
+   ],
+   "investments": [
+    {
+     "id": "budget:203908-p10-r1",
+     "title": "Budowa magazynu centralnego i zaplecza szkoleniowego na potrzeby ochrony ludności i obrony cywilnej w Powiecie Warszawskim Zachodnim wraz z infrastrukturą towarzyszącą",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r10",
+     "title": "Zakup i montaż monitoringu we wsi Macierzysz",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r11",
+     "title": "FS Macierzysz - Zakup i montaż kamer we wsi Macierzysz",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r12",
+     "title": "FS Wieruchów - Zakup i montaż kamery przy ul. Wieruchowskiej",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r15",
+     "title": "Modernizacja i wyposażenie placówek szkolnych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r16",
+     "title": "Wykonanie pokoju ciszy w szkole podstawowej",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r17",
+     "title": "Strefa aktywnego wypoczynku ze stołami do tenisa stołowego - Obszar Nr 12 Sołectwa",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r19",
+     "title": "Budowa monitoringu na terenie Przedszkola w Józefowie ul. Kasztanowa 12",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r20",
+     "title": "Modernizacja dachu przedszkola przy ul. Mickiewicza 51",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r21",
+     "title": "Modernizacja i wyposażenie placówek przedszkolnych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r24",
+     "title": "Budowa odwodnienia budynku komunalnego przy ul. Kasztanowej 14 w Józefowie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r25",
+     "title": "Budowa przepompowni ścieków oraz kanalizacji sanitarnej w Ożarowie Mazowieckim przy ul. 11 Listopada",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r26",
+     "title": "Budowa sieci kanalizacji sanitarnej w miejscowości Domaniewek Pierwszy ul. Południowa wraz z ul. Domaniewska.",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r27",
+     "title": "Budowa sieci kanalizacji sanitarnej w miejscowości Wolskie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r28",
+     "title": "Budowa sieci wodociągowej wzdłuż ul. Ożarowskiej od ul. Żbikowskiej w Pruszkowie do granicy z Gminą Ożarów Mazowiecki",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r29",
+     "title": "Budowa SUW Szeligi",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r30",
+     "title": "Budowa systemu odprowadzania wód opadowych w okolicach ulic Święcickiej, Warszawskiej i Rzecznej",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r31",
+     "title": "Budowa Ujęcia SUW Partyzantów oraz zbiorników retencyjnych na SUW Partyzantów",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r32",
+     "title": "Budowa ujęcia SUW Szeligi",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r33",
+     "title": "Budowa ujęcia SUW Święcice",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r34",
+     "title": "Budowa ujęcia wody w Umiastowie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r4",
+     "title": "Zakup samochodu ratowniczego dla OSP Święcice",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r6",
+     "title": "Zakup samochodu dla Straży Miejskiej w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r8",
+     "title": "FS Duchnice - Zakup i montaż monitoringu we wsi Duchnice",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p10-r9",
+     "title": "Rozbudowa monitoringu miejskiego na terenie Gminy",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r1",
+     "title": "Modernizacja monitoringu sieci wodociągowych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r10",
+     "title": "Wykonanie projektu i budowa zbiornika wody czystej na terenie Duchnic",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r11",
+     "title": "Wykonanie projektu i budowa zbiornika wody czystej na terenie wsi Mory",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r12",
+     "title": "Zabudowa samochodu",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r13",
+     "title": "Zwroty za wybudowane odcinki sieci wodno-kanalizacyjnych.",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r14",
+     "title": "Zakup sprzętu technicznego",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r16",
+     "title": "Rozbudowa Gminnego Punktu Selektywnego Zbierania Odpadów Komunalnych w Gminie Ożarów Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r17",
+     "title": "Rozbudowa Gminnego Punktu Selektywnego Zbierania Odpadów Komunalnych w Gminie Ożarów Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r18",
+     "title": "Rozbudowa Gminnego Punktu Selektywnego Zbierania Odpadów Komunalnych w Gminie Ożarów Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r2",
+     "title": "Poprawa stanu gospodarki wodno-ściekowej obszarów poza aglomeracją w gminie Ożarów Mazowiecki",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r20",
+     "title": "Zakup ciągnika wielofunkcyjnego średniej wielkości z kabiną i osprzętem do zimowego utrzymania chodników i koszenia na potrzeby Zakładu Usług Komunalnych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r22",
+     "title": "Mazowsze bez smogu",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r23",
+     "title": "Mazowsze bez smogu",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r25",
+     "title": "Budowa oświetlenia ulicznego na ulicy Rubinowej w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r26",
+     "title": "Projekt i modernizacja oświetlenia ulicznego",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r28",
+     "title": "Budowa skateparku w Płochocinie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r29",
+     "title": "FS Płochocin - Wykonanie systemu nawadniania terenów sportowo - rekreacyjnych we wsi Płochocin",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r3",
+     "title": "Projekt budowy sieci kanalizacji sanitarnej w miejscowości Kaputy ul. Wygodna",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r30",
+     "title": "FS Święcice - Zakup i montaż bezpiecznej nawierzchni na placu zabaw we wsi Święcice",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r31",
+     "title": "Projekt i budowa strefy relaksu w Ołtarzewie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r32",
+     "title": "Rozbudowa i przebudowa boiska sportowego Bloki Kabel",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r33",
+     "title": "Rozbudowa i przebudowa placu zabaw przy SP 1 w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r4",
+     "title": "Projekt i budowa bazy ZWIK",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r5",
+     "title": "Projekty sieci wod-kan na terenie Gminy",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r6",
+     "title": "Rekonstrukcja studni nr 2 na SUW Partyzantów w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r7",
+     "title": "Rozbudowa sieci wodno-kanalizacyjnej na terenie gminy",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r8",
+     "title": "Rozbudowa systemu kanalizacji sanitarnej w Gminie Ożarów Mazowiecki",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p11-r9",
+     "title": "Wykonanie projektu i budowa nowego zbiornika retencji wody na SUW Święcice",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r1",
+     "title": "Rozbudowa placu zabaw Osiedle Ołtarzew przy ul. Parkowej z uwzględnieniem huśtawki dla osób niepełnosprawnych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r10",
+     "title": "Projekt budowy Centrum opiekuńczego w Józefowie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r11",
+     "title": "Projekt i budowa Gminnego Centrum Kultury.",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r14",
+     "title": "Modernizacja kortów tenisowych w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r15",
+     "title": "Projekt budowy boiska przy Szkole Podstawowej w Ołtarzewie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r16",
+     "title": "Projekt i budowa boiska przy SP Umiastów",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r17",
+     "title": "Rozbudowa boiska Płochocin Wieś",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r18",
+     "title": "Wykonanie projektu hali sportowej przy Szkole Podstawowej nr 1 w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r19",
+     "title": "Piłkarska arena rodzinna - Obszar Nr 12 Sołectwa",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r2",
+     "title": "Rozbudowa placu zabaw przy Domu Kultury Uśmiech w Józefowie z uwzględnieniem huśtawki dla osób niepełnosprawnych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r21",
+     "title": "Doposażenie terenów rekreacyjnych we wsi Wolskie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r22",
+     "title": "FS Wolskie - Rozbudowa terenów rekreacyjno - sportowych we wsi Wolskie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r23",
+     "title": "Siłownia plenerowa przy basenie - Obszar Nr 10 Ożarów Mazowiecki - osiedle Zientarówka.",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r24",
+     "title": "Srefa Street Workout we wsi Wolskie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r25",
+     "title": "Strefa workout przy hali widowiskowo - sportowej w Kręczkach - Obszar Nr 12 Sołectwa",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r3",
+     "title": "Rozbudowa placu zabaw przy Przedszkolu w Józefowie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r4",
+     "title": "Utworzenie terenów rekreacyjno-edukacyjnych oraz rewitalizacja stawów w Umiastowie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r5",
+     "title": "FS Pogroszew Kolonia - Zakup altany dla wsi Pogroszew Kolonia",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r6",
+     "title": "Wyposażenie czytelni w budynku dworca PKP",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p12-r9",
+     "title": "Opracowanie projektu budynku rekreacyjno - kulturowego na terenie Towarzystwa Miłośników Ołtarzewa",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r10",
+     "title": "FS Kaputy - Kręczki - Budowa chodnika na drodze 8KDD przy skrzyżowaniu z ul. Willowa Aleja",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r11",
+     "title": "FS Ołtarzew Wieś - Montaż progów zwalniających we wsi Ołtarzew",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r12",
+     "title": "Koncepcja przebudowy ul. Lipowej w Płochocinie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r13",
+     "title": "Projekt budowy przepraw nad torami kolejowymi, oraz budowa przepraw nad torami kolejowymi w ciągu dróg wojewódzkich Nr 718 i 701 z rozbudową skrzyżowania drogi krajowej Nr 92 z drogą powiatową Nr 4122W ul. Strzykulska gm. Ożarów Mazowiecki",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r14",
+     "title": "Projekt budowy chodnika ul. Sadowa w Jawczycach",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r15",
+     "title": "Projekt budowy ulicy Brzegowej od ulicy Ceramicznej do ulicy Duchnickiej w Ołtarzewie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r16",
+     "title": "Projekt i budowa ścieżki rowerowej wzdłuż ulicy Poznańskiej w Gminie Ożarów Mazowiecki",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r17",
+     "title": "Projekt i przebudowa drogi DK92 z ul. Zamoyskiego wraz z sygnalizacją świetlną",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r18",
+     "title": "Projekt rozbudowy dróg gminnych ul. Głogowej, ul. Dereniowej, ul. Bez nazwy nr 69 oraz odcinka ulicy Orzechowej wraz ze skrzyżowaniami z drogami powiatowymi w Strzykułach.",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r19",
+     "title": "Projekt rozbudowy DW 701 ul. Ożarowskiej w postaci budowy chodnika",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r20",
+     "title": "Projekt rozbudowy skrzyżowania DW700, DW 701 i drogi gminnej ul. Fabryczna w postaci ronda",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r3",
+     "title": "Budowa skrzyżowania DK92 ul. Poznańskiej i DW700 ul. Warszawskiej w Święcicach wraz z sygnalizacją świetlną.",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r4",
+     "title": "Budowa ul. Wierzbowej",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r5",
+     "title": "Budowa ulicy Kapuckiej w Ożarowie Mazowieckim - etap I",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r6",
+     "title": "Budowa ulicy Wschodzącego Słońca w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r7",
+     "title": "Budowa wyniesionego skrzyżowania ulic Przyparkowej i Sadowej w Jawczycach",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r8",
+     "title": "FS Domaniewek - Budowa progów zwalniających na ul. Południowej",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p8-r9",
+     "title": "FS Duchnice - Budowa progu zwalniającego na ul. Duchnicka a ul. Architektów we wsi Duchnice",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r1",
+     "title": "Projekt ul. Sochaczewskiej",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r10",
+     "title": "Promowanie zrównoważonej mobilności miejskiej poprzez rozwój sieci dróg rowerowych na terenie gminy Ożarów Mazowiecki - etap II",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r11",
+     "title": "Zakup wiat przystankowych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r14",
+     "title": "Nabycie nieruchomości z terenu Gminy Ożarów Mazowiecki",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r15",
+     "title": "Nabycie nieruchomości z terenu Gminy Ożarów Mazowiecki",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r17",
+     "title": "Budowa kotłowni gazowej w budynku kom. przy ul. Kierbedzia 4, 4A, 6",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r18",
+     "title": "Budowa kotłowni gazowej w budynku kom. przy ul. Poznańskiej 167A",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r19",
+     "title": "Modernizacja budynków komunalnych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r2",
+     "title": "Projekty i przebudowa dróg gminnych",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r20",
+     "title": "Projekt i budowa budynku socjalnego.",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r21",
+     "title": "Zakup i montaż domofonów w budynku komunalnym przy ul. Poznańskiej 167",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r22",
+     "title": "Zakup i montaż monitoringu w budynku komunalnym przy ul. Umiastowskiej 68a",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r25",
+     "title": "Modernizacja budynku Urzędu Miejskiego przy ul. Kolejowej 2",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r26",
+     "title": "Modernizacja budynku Urzędu Miejskiego przy ul. Konotopskiej 4",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r27",
+     "title": "Zakup serwera",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r28",
+     "title": "Zakup drukarek",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r29",
+     "title": "Zakup sprzętu i oprogramowania w ramach projektu \" Cyberbezpieczny Samorząd\"",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r3",
+     "title": "Promowanie zrównoważonej mobilności miejskiej poprzez rozwój sieci dróg rowerowych na terenie gminy Ożarów Mazowiecki",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r30",
+     "title": "Zakup sprzętu i oprogramowania w ramach projektu \" Cyberbezpieczny Samorząd\"",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r31",
+     "title": "Zakup sprzętu i oprogramowania w ramach projektu \" Cyberbezpieczny Samorząd\"",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r34",
+     "title": "Realizacja zadań własnych w ramach Programu OLiOC",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r4",
+     "title": "Przebudowa ulicy Parkowej i Lipowej na osiedlu Ołtarzew w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r5",
+     "title": "Wykonanie projektu budowy ulicy Kapuckiej",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r6",
+     "title": "Wykonanie projektu i budowa chodnika ul Mazowiecka w Ożarowie Mazowieckim",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r7",
+     "title": "Wykonanie projektu rozbudowy dróg gminnych ulic Strumykowej, Poprzecznej, Karłowicza, Niemena w Wolicy",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r8",
+     "title": "Wykonanie projektu rozbudowy ul. Stołecznej w Płochocinie",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "budget:203908-p9-r9",
+     "title": "Promowanie zrównoważonej mobilności miejskiej poprzez rozwój sieci dróg rowerowych na terenie gminy Ożarów Mazowiecki - etap II",
+     "recordType": "budget-task",
+     "sourceId": "budget"
+    },
+    {
+     "id": "procurement:ocds-148610-b87655de-656f-45ae-b945-e48dafcae004",
+     "title": "Zapewnienie kompleksowej opieki medycznej dla pracowników Urzędu Miejskiego w Ożarowie Mazowieckim",
+     "recordType": "procurement",
+     "sourceId": "procurement"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "permits": [
