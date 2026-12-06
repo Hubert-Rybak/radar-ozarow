@@ -79,9 +79,13 @@ class PublicationSafety(unittest.TestCase):
         self.rejects(lambda c: c['permits.json']['records'][0]['parcelIds'].append('143206_5.0003.999999'))
 
     def test_dates_kinds_and_field_types_are_strict(self):
+        # The ID prefix must mismatch whatever kind the newest real record has;
+        # the published snapshot decides which kind comes first.
+        first_kind = self.candidate['permits.json']['records'][0]['kind']
+        wrong_id = 'permit:wrong-kind' if first_kind == 'notification' else 'notification:wrong-kind'
         for field, value in [('kind', 'permit'), ('applicationDate', '2025-02-30'),
                              ('applicationDate', 20250101), ('decisionDate', 'yesterday'),
-                             ('parcelIds', '143206_5.0003.20/2'), ('id', 'permit:wrong-kind')]:
+                             ('parcelIds', '143206_5.0003.20/2'), ('id', wrong_id)]:
             with self.subTest(field=field):
                 self.rejects(lambda c: c['permits.json']['records'][0].__setitem__(field, value))
 
