@@ -1,13 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T21:37:13.001467Z",
+  "generatedAt": "2026-12-07T14:00:21.133249Z",
   "source": {
     "name": "GUNB RWDZ",
     "url": "https://wyszukiwarka.gunb.gov.pl/pobranie.html",
-    "downloadedAt": "2026-12-01T21:35:02.755941Z",
-    "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-01; faktyczne wpisy 2025-01-09–2026-11-06. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne."
+    "downloadedAt": "2026-12-07T13:52:08.693565Z",
+    "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-07; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne."
   },
   "records": [
+    {
+      "id": "permit:ST-MZ-OZ/WNIOSEK/36530/2026",
+      "kind": "decision",
+      "title": "Budowa — budynek mieszkalny",
+      "description": "Bezpieczny skrót rodzaju inwestycji. Swobodny opis GUNB pominięto ze względu na możliwość występowania danych osobowych.",
+      "applicationDate": "2026-11-27",
+      "decisionDate": "2026-12-02",
+      "decisionNumber": "1283/2026",
+      "status": "Decyzja odnotowana — wynik nieudostępniony w CSV",
+      "locality": "Święcice",
+      "street": "",
+      "municipality": "Ożarów Mazowiecki (miasto i obszar wiejski)",
+      "cadastralRegion": "143206_5.0023",
+      "parcelNumbers": [
+        "261/10"
+      ],
+      "parcelIds": [],
+      "category": "XXVI",
+      "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
+    },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/34666/2026",
       "kind": "decision",
@@ -2886,6 +2908,30 @@
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_zgloszenia_2022_up.zip",
       "geometryStatus": "matched",
       "geometryNote": "Potwierdzone obrysy ULDK: 2/2."
+    },
+    {
+      "id": "permit:ST-MZ-OZ/WNIOSEK/16909/2026",
+      "kind": "decision",
+      "title": "Budowa — budynek mieszkalny jednorodzinny",
+      "description": "Bezpieczny skrót rodzaju inwestycji. Swobodny opis GUNB pominięto ze względu na możliwość występowania danych osobowych.",
+      "applicationDate": "2026-06-02",
+      "decisionDate": "2026-12-03",
+      "decisionNumber": "1295/2026",
+      "status": "Decyzja odnotowana — wynik nieudostępniony w CSV",
+      "locality": "Ożarów Mazowiecki",
+      "street": "",
+      "municipality": "Ożarów Mazowiecki (miasto i obszar wiejski)",
+      "cadastralRegion": "143206_4.0006",
+      "parcelNumbers": [
+        "30/16"
+      ],
+      "parcelIds": [
+        "143206_4.0006.30/16"
+      ],
+      "category": "I",
+      "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
+      "geometryStatus": "matched",
+      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/16907/2026",
@@ -7770,14 +7816,13 @@
         "78/118"
       ],
       "parcelIds": [
-        "143206_4.0003.48/2",
         "143206_4.0003.74/28",
         "143206_4.0003.76/11"
       ],
       "category": "IV",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
       "geometryStatus": "partial",
-      "geometryNote": "Potwierdzone obrysy ULDK: 3/4. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
+      "geometryNote": "Potwierdzone obrysy ULDK: 2/4. Brak wiarygodnej odpowiedzi ULDK: 2 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/28608/2025",
@@ -11121,13 +11166,11 @@
       "parcelNumbers": [
         "14"
       ],
-      "parcelIds": [
-        "143206_4.0002.14"
-      ],
+      "parcelIds": [],
       "category": "XXVI",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "notification:ST-MZ-OZ/ZGŁOSZENIE/2611/2025",

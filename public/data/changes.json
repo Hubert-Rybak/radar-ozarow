@@ -1,8 +1,39 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-01T21:44:24Z",
+ "generatedAt": "2026-12-07T14:07:23Z",
  "since": "2026-10-03",
  "days": [
+  {
+   "date": "2026-12-07",
+   "permits": [
+    {
+     "id": "permit:ST-MZ-OZ/WNIOSEK/36530/2026",
+     "title": "Budowa — budynek mieszkalny",
+     "kind": "decision",
+     "locality": "Święcice"
+    },
+    {
+     "id": "permit:ST-MZ-OZ/WNIOSEK/16909/2026",
+     "title": "Budowa — budynek mieszkalny jednorodzinny",
+     "kind": "decision",
+     "locality": "Ożarów Mazowiecki"
+    }
+   ],
+   "investments": [
+    {
+     "id": "environmental:96362",
+     "title": "Postępowanie środowiskowe — publikacja 96362",
+     "recordType": "planning-case",
+     "sourceId": "environmental"
+    },
+    {
+     "id": "procurement:ocds-148610-9fac82fb-ef09-4943-b56b-a44e86b0fd8a",
+     "title": "Remont cząstkowy nawierzchni asfaltowych dróg gminnych na terenie Gminy Ożarów Mazowiecki",
+     "recordType": "procurement",
+     "sourceId": "procurement"
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "permits": [
