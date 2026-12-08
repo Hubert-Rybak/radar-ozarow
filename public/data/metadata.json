@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-07T14:00:21.133249Z",
-  "recordCount": 511,
-  "parcelCount": 928,
-  "matchedRecordCount": 427,
-  "partialRecordCount": 31,
+  "generatedAt": "2026-12-08T14:43:10.833114Z",
+  "recordCount": 513,
+  "parcelCount": 931,
+  "matchedRecordCount": 428,
+  "partialRecordCount": 32,
   "unresolvedRecordCount": 53,
-  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-07; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
+  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-08; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
   "warnings": [
     "Decyzja w CSV nie oznacza pozwolenia: eksport nie podaje wyniku rozstrzygnięcia. Wniosek i zgłoszenie są odrębnymi rodzajami wpisów.",
     "Powtarzające się wiersze działek połączono według identyfikatora systemowego GUNB; wniosek z odnotowaną decyzją to jeden wpis typu decyzja.",
     "CSV może zawierać błędy/nieaktualne numery działek; nie korygowano identyfikatorów według nazw miejscowości.",
     "Import obejmuje datę wpływu w wybranym zakresie, nie wszystkie decyzje wydane w tym okresie dla starszych wniosków; brak danych sprzed zakresu.",
     "W bieżącym wycinku CSV każdy wniosek ma odnotowaną decyzję; nie ma wpisów typu sam wniosek. Nie oznacza braku nierozpatrzonych wniosków w gminie — eksport CSV nie gwarantuje ich kompletności.",
-    "ULDK nie potwierdził 98 odwołań po ograniczonych próbach. Mogą to być zmienione działki, błędy CSV lub odpowiedzi usługi.",
+    "ULDK nie potwierdził 99 odwołań po ograniczonych próbach. Mogą to być zmienione działki, błędy CSV lub odpowiedzi usługi.",
     "Nieprawidłowe, obce lub niejednoznaczne odwołania katastralne: 40 wierszy CSV; zachowano wpisy wybrane po TERC bez zgadywania geometrii."
   ],
   "sources": [
@@ -31,30 +31,30 @@
     {
       "name": "GUNB permit",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "downloadedAt": "2026-12-07T13:51:56.549914Z",
-      "sha256": "b9c3dd7babbd83bf5ca05945d60a7915eccd6b2361190332430e8b5049db4972",
-      "byteCount": 47024509,
-      "httpLastModified": "Sun, 06 Dec 2026 22:35:07 GMT",
-      "httpETag": "\"2cd897d-661feb8a5cc1b\""
+      "downloadedAt": "2026-12-08T14:40:54.233313Z",
+      "sha256": "dfd0abc649808a583bac342371da708abebfbb93557fc2c131669971eabb745e",
+      "byteCount": 47042183,
+      "httpLastModified": "Mon, 07 Dec 2026 22:35:08 GMT",
+      "httpETag": "\"2cdce87-66212d689ff6c\""
     },
     {
       "name": "GUNB notification",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_zgloszenia_2022_up.zip",
-      "downloadedAt": "2026-12-07T13:52:08.693565Z",
-      "sha256": "737db933e9e7160d4b91d6f48f112990c2f521dee359d5687bd9b93ec6532401",
-      "byteCount": 26731965,
-      "httpLastModified": "Sun, 06 Dec 2026 22:36:04 GMT",
-      "httpETag": "\"197e5bd-661febc08adfb\""
+      "downloadedAt": "2026-12-08T14:41:03.033226Z",
+      "sha256": "42bbd7183e70c1a9c9241f857b09aa2fd364d76a1b341474e22272adf2db138e",
+      "byteCount": 26756560,
+      "httpLastModified": "Mon, 07 Dec 2026 22:36:07 GMT",
+      "httpETag": "\"19845d0-66212da09622c\""
     }
   ],
   "dateRange": {
     "requestedStart": "2025-01-01",
-    "requestedEnd": "2026-12-07",
+    "requestedEnd": "2026-12-08",
     "actualStart": "2025-01-09",
     "actualEnd": "2026-11-27"
   },
   "kindCounts": {
-    "decision": 402,
+    "decision": 404,
     "notification": 109
   },
   "localityCounts": {
@@ -83,7 +83,7 @@
     "Pogroszew": 12,
     "Pogroszew-Kolonia": 12,
     "Płochocin": 48,
-    "Strzykuły": 11,
+    "Strzykuły": 12,
     "Szeligi": 14,
     "Truskaw": 1,
     "Umiastów": 23,
@@ -91,19 +91,19 @@
     "Wojcieszyn": 1,
     "Wolica": 8,
     "Wolskie": 6,
-    "Święcice": 43
+    "Święcice": 44
   },
   "rawStatistics": {
     "permit": {
-      "totalRows": 701859,
-      "scopedRows": 5690,
+      "totalRows": 702082,
+      "scopedRows": 5694,
       "dateFilteredRows": 4838,
       "invalidDateRows": 0,
       "missingIdRows": 0,
       "invalidParcelRows": 23
     },
     "notification": {
-      "totalRows": 965407,
+      "totalRows": 966115,
       "scopedRows": 969,
       "dateFilteredRows": 591,
       "invalidDateRows": 0,
@@ -112,17 +112,17 @@
     }
   },
   "geometryCoverage": {
-    "candidateParcelCount": 1026,
-    "attemptedParcelCount": 1026,
-    "confirmedParcelCount": 928,
-    "failedParcelCount": 98,
+    "candidateParcelCount": 1030,
+    "attemptedParcelCount": 1030,
+    "confirmedParcelCount": 931,
+    "failedParcelCount": 99,
     "unattemptedParcelCount": 0,
     "strategy": "newest applications first; full exact-ID validation",
     "maxParcels": 0,
-    "reusedParcelCount": 77,
-    "freshParcelCount": 851,
+    "reusedParcelCount": 928,
+    "freshParcelCount": 3,
     "downloadedAtStart": "2026-11-09T11:50:47.378574Z",
-    "downloadedAtEnd": "2026-12-07T14:00:21.052994Z"
+    "downloadedAtEnd": "2026-12-08T14:42:04.968652Z"
   },
   "cadastralRegions": [
     {
@@ -437,6 +437,7 @@
     "143206_5.0022.217/5",
     "143206_5.0022.248/2",
     "143206_5.0022.396/1",
+    "143206_5.0022.415/1",
     "143206_5.0023.110",
     "143206_5.0023.261/10",
     "143206_5.0023.56",
@@ -459,5 +460,5 @@
     "rawSourceCacheShared": false,
     "maximumLossFraction": 0.2
   },
-  "publicEvidenceResponseCount": 974
+  "publicEvidenceResponseCount": 977
 }

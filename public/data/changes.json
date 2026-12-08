@@ -1,8 +1,26 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-07T14:07:23Z",
+ "generatedAt": "2026-12-08T14:50:05Z",
  "since": "2026-10-03",
  "days": [
+  {
+   "date": "2026-12-08",
+   "permits": [
+    {
+     "id": "permit:ST-MZ-OZ/WNIOSEK/31384/2026",
+     "title": "Budowa — infrastruktura wodno-kanalizacyjna",
+     "kind": "decision",
+     "locality": "Święcice"
+    },
+    {
+     "id": "permit:ST-MZ-OZ/WNIOSEK/34097/2025",
+     "title": "Budowa — obiekt usługowy lub handlowy",
+     "kind": "decision",
+     "locality": "Strzykuły"
+    }
+   ],
+   "investments": []
+  },
   {
    "date": "2026-12-07",
    "permits": [
