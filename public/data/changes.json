@@ -1,8 +1,26 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-09T17:09:41Z",
+ "generatedAt": "2026-12-10T18:44:02Z",
  "since": "2026-10-03",
  "days": [
+  {
+   "date": "2026-12-10",
+   "permits": [
+    {
+     "id": "notification:ST-MZ-OZ/ZGŁOSZENIE/8332/2026",
+     "title": "Budowa — obiekt budowlany",
+     "kind": "notification",
+     "locality": "Duchnice"
+    },
+    {
+     "id": "permit:ST-MZ-OZ/WNIOSEK/23523/2026",
+     "title": "Budowa — budynek mieszkalny jednorodzinny",
+     "kind": "decision",
+     "locality": "Kręczki"
+    }
+   ],
+   "investments": []
+  },
   {
    "date": "2026-12-08",
    "permits": [

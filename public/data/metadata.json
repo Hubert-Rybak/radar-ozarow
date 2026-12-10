@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T17:03:06.051004Z",
-  "recordCount": 513,
-  "parcelCount": 931,
-  "matchedRecordCount": 428,
+  "generatedAt": "2026-12-10T18:37:25.383791Z",
+  "recordCount": 515,
+  "parcelCount": 935,
+  "matchedRecordCount": 430,
   "partialRecordCount": 32,
   "unresolvedRecordCount": 53,
-  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-09; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
+  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-10; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
   "warnings": [
     "Decyzja w CSV nie oznacza pozwolenia: eksport nie podaje wyniku rozstrzygnięcia. Wniosek i zgłoszenie są odrębnymi rodzajami wpisów.",
     "Powtarzające się wiersze działek połączono według identyfikatora systemowego GUNB; wniosek z odnotowaną decyzją to jeden wpis typu decyzja.",
@@ -31,37 +31,37 @@
     {
       "name": "GUNB permit",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "downloadedAt": "2026-12-09T17:00:47.460725Z",
-      "sha256": "1d325a049db0d8d120d340cbb0d428919bc47aca623787c99f6ffdc0214bd31a",
-      "byteCount": 47056586,
-      "httpLastModified": "Tue, 08 Dec 2026 22:35:08 GMT",
-      "httpETag": "\"2ce06ca-66226f4628791\""
+      "downloadedAt": "2026-12-10T18:34:59.204819Z",
+      "sha256": "a71e061cb9951fc00db8dd04e4a8f34a32021b43d64035c250471a048d5f0bbe",
+      "byteCount": 47074997,
+      "httpLastModified": "Wed, 09 Dec 2026 22:35:08 GMT",
+      "httpETag": "\"2ce4eb5-6623b123c8f1b\""
     },
     {
       "name": "GUNB notification",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_zgloszenia_2022_up.zip",
-      "downloadedAt": "2026-12-09T17:00:57.822615Z",
-      "sha256": "1bf59c7303436fc8069a09683ab278c5efeac2c71d351cf4b4b177fa268c98bc",
-      "byteCount": 26800808,
-      "httpLastModified": "Tue, 08 Dec 2026 22:36:05 GMT",
-      "httpETag": "\"198f2a8-66226f7c2c991\""
+      "downloadedAt": "2026-12-10T18:35:09.728094Z",
+      "sha256": "3c97dbd98b2791df081b5ce35f5b6e0252434702ef283141068435b3ff86059a",
+      "byteCount": 26823834,
+      "httpLastModified": "Wed, 09 Dec 2026 22:36:06 GMT",
+      "httpETag": "\"1994c9a-6623b15a77f7b\""
     }
   ],
   "dateRange": {
     "requestedStart": "2025-01-01",
-    "requestedEnd": "2026-12-09",
+    "requestedEnd": "2026-12-10",
     "actualStart": "2025-01-09",
     "actualEnd": "2026-11-27"
   },
   "kindCounts": {
-    "decision": 404,
-    "notification": 109
+    "decision": 405,
+    "notification": 110
   },
   "localityCounts": {
     "Bronisze": 12,
     "Błonie": 1,
     "Domaniewek": 1,
-    "Duchnice": 42,
+    "Duchnice": 43,
     "Gołaszew": 5,
     "Jawczyce": 19,
     "Józefów": 4,
@@ -69,7 +69,7 @@
     "Konotopa": 4,
     "Koprki": 1,
     "Kopytów": 1,
-    "Kręczki": 11,
+    "Kręczki": 12,
     "Leszno": 1,
     "Macierzysz": 22,
     "Michałówek": 1,
@@ -95,16 +95,16 @@
   },
   "rawStatistics": {
     "permit": {
-      "totalRows": 702250,
-      "scopedRows": 5694,
+      "totalRows": 702489,
+      "scopedRows": 5698,
       "dateFilteredRows": 4838,
       "invalidDateRows": 0,
       "missingIdRows": 0,
       "invalidParcelRows": 23
     },
     "notification": {
-      "totalRows": 967602,
-      "scopedRows": 969,
+      "totalRows": 968384,
+      "scopedRows": 970,
       "dateFilteredRows": 591,
       "invalidDateRows": 0,
       "missingIdRows": 0,
@@ -112,17 +112,17 @@
     }
   },
   "geometryCoverage": {
-    "candidateParcelCount": 1030,
-    "attemptedParcelCount": 1030,
-    "confirmedParcelCount": 931,
+    "candidateParcelCount": 1034,
+    "attemptedParcelCount": 1034,
+    "confirmedParcelCount": 935,
     "failedParcelCount": 99,
     "unattemptedParcelCount": 0,
     "strategy": "newest applications first; full exact-ID validation",
     "maxParcels": 0,
-    "reusedParcelCount": 926,
+    "reusedParcelCount": 930,
     "freshParcelCount": 5,
-    "downloadedAtStart": "2026-11-10T11:25:22.588186Z",
-    "downloadedAtEnd": "2026-12-09T17:01:24.370545Z"
+    "downloadedAtStart": "2026-11-12T11:30:50.148151Z",
+    "downloadedAtEnd": "2026-12-10T18:35:36.454198Z"
   },
   "cadastralRegions": [
     {
@@ -460,5 +460,5 @@
     "rawSourceCacheShared": false,
     "maximumLossFraction": 0.2
   },
-  "publicEvidenceResponseCount": 977
+  "publicEvidenceResponseCount": 981
 }
