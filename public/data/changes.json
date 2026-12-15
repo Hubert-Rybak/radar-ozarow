@@ -1,8 +1,33 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T19:49:14Z",
+ "generatedAt": "2026-12-15T23:38:00Z",
  "since": "2026-10-03",
  "days": [
+  {
+   "date": "2026-12-15",
+   "permits": [
+    {
+     "id": "permit:ST-MZ-OZ/WNIOSEK/32714/2026",
+     "title": "Przebudowa — obiekt budowlany",
+     "kind": "decision",
+     "locality": "Duchnice"
+    }
+   ],
+   "investments": [
+    {
+     "id": "environmental:96376",
+     "title": "Postępowanie środowiskowe — publikacja 96376",
+     "recordType": "planning-case",
+     "sourceId": "environmental"
+    },
+    {
+     "id": "environmental:96380",
+     "title": "Postępowanie środowiskowe — publikacja 96380",
+     "recordType": "planning-case",
+     "sourceId": "environmental"
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "permits": [
