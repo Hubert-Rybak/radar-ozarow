@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T23:30:55.297239Z",
+  "generatedAt": "2026-12-16T14:39:18.704285Z",
   "recordCount": 517,
   "parcelCount": 938,
   "matchedRecordCount": 432,
   "partialRecordCount": 32,
   "unresolvedRecordCount": 53,
-  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-15; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
+  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-16; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
   "warnings": [
     "Decyzja w CSV nie oznacza pozwolenia: eksport nie podaje wyniku rozstrzygnięcia. Wniosek i zgłoszenie są odrębnymi rodzajami wpisów.",
     "Powtarzające się wiersze działek połączono według identyfikatora systemowego GUNB; wniosek z odnotowaną decyzją to jeden wpis typu decyzja.",
@@ -31,7 +31,7 @@
     {
       "name": "GUNB permit",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "downloadedAt": "2026-12-15T23:28:40.824494Z",
+      "downloadedAt": "2026-12-16T14:37:18.637624Z",
       "sha256": "060ad14261da94324df9e1ad474850ce42ebb1576f5cf7f144ff59b6ed9a6787",
       "byteCount": 47162064,
       "httpLastModified": "Tue, 15 Dec 2026 22:35:10 GMT",
@@ -40,7 +40,7 @@
     {
       "name": "GUNB notification",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_zgloszenia_2022_up.zip",
-      "downloadedAt": "2026-12-15T23:28:51.132959Z",
+      "downloadedAt": "2026-12-16T14:37:27.073980Z",
       "sha256": "64cbf17ef3dba615641e2ad696aa76c93e4cd3d3ec249cac6aa0b42a3f8380aa",
       "byteCount": 26929318,
       "httpLastModified": "Tue, 15 Dec 2026 22:36:11 GMT",
@@ -49,7 +49,7 @@
   ],
   "dateRange": {
     "requestedStart": "2025-01-01",
-    "requestedEnd": "2026-12-15",
+    "requestedEnd": "2026-12-16",
     "actualStart": "2025-01-09",
     "actualEnd": "2026-11-27"
   },
@@ -119,8 +119,8 @@
     "unattemptedParcelCount": 0,
     "strategy": "newest applications first; full exact-ID validation",
     "maxParcels": 0,
-    "reusedParcelCount": 937,
-    "freshParcelCount": 1,
+    "reusedParcelCount": 938,
+    "freshParcelCount": 0,
     "downloadedAtStart": "2026-11-17T12:06:19.862056Z",
     "downloadedAtEnd": "2026-12-15T23:29:08.815134Z"
   },

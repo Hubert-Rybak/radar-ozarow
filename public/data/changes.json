@@ -1,8 +1,20 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T23:38:00Z",
+ "generatedAt": "2026-12-16T14:45:07Z",
  "since": "2026-10-03",
  "days": [
+  {
+   "date": "2026-12-16",
+   "permits": [],
+   "investments": [
+    {
+     "id": "environmental:96381",
+     "title": "Postępowanie środowiskowe — publikacja 96381",
+     "recordType": "planning-case",
+     "sourceId": "environmental"
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "permits": [
