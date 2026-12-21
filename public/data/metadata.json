@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T09:36:30.947805Z",
+  "generatedAt": "2026-12-21T10:57:01.073550Z",
   "recordCount": 517,
   "parcelCount": 938,
   "matchedRecordCount": 432,
   "partialRecordCount": 32,
   "unresolvedRecordCount": 53,
-  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-20; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
+  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-21; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
   "warnings": [
     "Decyzja w CSV nie oznacza pozwolenia: eksport nie podaje wyniku rozstrzygnięcia. Wniosek i zgłoszenie są odrębnymi rodzajami wpisów.",
     "Powtarzające się wiersze działek połączono według identyfikatora systemowego GUNB; wniosek z odnotowaną decyzją to jeden wpis typu decyzja.",
@@ -31,25 +31,25 @@
     {
       "name": "GUNB permit",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "downloadedAt": "2026-12-20T09:34:25.552089Z",
-      "sha256": "88ba7579f0cd69244b58aa18dc73a3d2696091eaea029f10c66ee84747d01aaa",
+      "downloadedAt": "2026-12-21T10:54:20.969139Z",
+      "sha256": "19ecb4f0875eaafe4124e6fc5332c480b46808156b09d406afab7b40b604aa03",
       "byteCount": 47211929,
-      "httpLastModified": "Sat, 19 Dec 2026 22:35:08 GMT",
-      "httpETag": "\"2d06599-663043ca6bd14\""
+      "httpLastModified": "Sun, 20 Dec 2026 22:35:09 GMT",
+      "httpETag": "\"2d06599-663185a84a602\""
     },
     {
       "name": "GUNB notification",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_zgloszenia_2022_up.zip",
-      "downloadedAt": "2026-12-20T09:34:33.229354Z",
-      "sha256": "acaefba2dddd630d9be30edb7d99d03753d044567a02034b93d172aa25fa8207",
+      "downloadedAt": "2026-12-21T10:54:30.705153Z",
+      "sha256": "00d8ba7ab84c7e9a808d3151298896cb8e083936903da108d557367553d2a2d7",
       "byteCount": 26999183,
-      "httpLastModified": "Sat, 19 Dec 2026 22:36:16 GMT",
-      "httpETag": "\"19bf98f-6630440b41794\""
+      "httpLastModified": "Sun, 20 Dec 2026 22:36:05 GMT",
+      "httpETag": "\"19bf98f-663185de11f42\""
     }
   ],
   "dateRange": {
     "requestedStart": "2025-01-01",
-    "requestedEnd": "2026-12-20",
+    "requestedEnd": "2026-12-21",
     "actualStart": "2025-01-09",
     "actualEnd": "2026-11-27"
   },
@@ -119,8 +119,8 @@
     "unattemptedParcelCount": 0,
     "strategy": "newest applications first; full exact-ID validation",
     "maxParcels": 0,
-    "reusedParcelCount": 932,
-    "freshParcelCount": 6,
+    "reusedParcelCount": 938,
+    "freshParcelCount": 0,
     "downloadedAtStart": "2026-11-21T11:26:22.543095Z",
     "downloadedAtEnd": "2026-12-20T09:34:57.685968Z"
   },
