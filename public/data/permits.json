@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T10:57:01.073550Z",
+  "generatedAt": "2026-12-22T10:44:08.347829Z",
   "source": {
     "name": "GUNB RWDZ",
     "url": "https://wyszukiwarka.gunb.gov.pl/pobranie.html",
-    "downloadedAt": "2026-12-21T10:54:30.705153Z",
-    "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-21; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne."
+    "downloadedAt": "2026-12-22T10:30:37.877236Z",
+    "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-22; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne."
   },
   "records": [
     {
@@ -589,13 +589,11 @@
       "parcelNumbers": [
         "19/57"
       ],
-      "parcelIds": [
-        "143206_5.0034.19/57"
-      ],
+      "parcelIds": [],
       "category": "XVII",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/29480/2026",
