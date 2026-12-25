@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T10:55:51.001099Z",
+  "generatedAt": "2026-12-25T11:05:55.217867Z",
   "source": {
     "name": "GUNB RWDZ",
     "url": "https://wyszukiwarka.gunb.gov.pl/pobranie.html",
-    "downloadedAt": "2026-12-24T10:42:24.782628Z",
-    "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-24; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne."
+    "downloadedAt": "2026-12-25T10:50:00.221707Z",
+    "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-25; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne."
   },
   "records": [
     {
@@ -920,15 +920,11 @@
         "455",
         "456"
       ],
-      "parcelIds": [
-        "143206_4.0010.454",
-        "143206_4.0010.455",
-        "143206_4.0010.456"
-      ],
+      "parcelIds": [],
       "category": "I",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 3/3."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/3. Brak wiarygodnej odpowiedzi ULDK: 3 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/28548/2026",
@@ -1386,13 +1382,11 @@
       "parcelNumbers": [
         "3/8"
       ],
-      "parcelIds": [
-        "143206_5.0033.3/8"
-      ],
+      "parcelIds": [],
       "category": "XXIV",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "notification:ST-MZ-OZ/ZGŁOSZENIE/6124/2026",
@@ -1741,14 +1735,11 @@
         "34/12",
         "34/3"
       ],
-      "parcelIds": [
-        "143206_5.0011.34/12",
-        "143206_5.0011.34/3"
-      ],
+      "parcelIds": [],
       "category": "XVIII",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 2/2."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/2. Brak wiarygodnej odpowiedzi ULDK: 2 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/24414/2026",
@@ -1790,13 +1781,11 @@
       "parcelNumbers": [
         "109"
       ],
-      "parcelIds": [
-        "143206_4.0007.109"
-      ],
+      "parcelIds": [],
       "category": "XXVI",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/25776/2026",
@@ -2344,13 +2333,11 @@
       "parcelNumbers": [
         "107/17"
       ],
-      "parcelIds": [
-        "143206_5.0016.107/17"
-      ],
+      "parcelIds": [],
       "category": "I",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "notification:ST-MZ-PL/ZGŁOSZENIE/4365/2026",
@@ -2718,16 +2705,11 @@
         "34/1",
         "38"
       ],
-      "parcelIds": [
-        "143206_4.0009.22/10",
-        "143206_4.0009.22/8",
-        "143206_4.0009.34/1",
-        "143206_4.0009.38"
-      ],
+      "parcelIds": [],
       "category": "XIV",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 4/4."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/4. Brak wiarygodnej odpowiedzi ULDK: 4 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/17733/2026",
@@ -2792,13 +2774,11 @@
       "parcelNumbers": [
         "108"
       ],
-      "parcelIds": [
-        "143206_4.0004.108"
-      ],
+      "parcelIds": [],
       "category": "I",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/17358/2026",
@@ -3827,14 +3807,11 @@
         "36/14",
         "36/15"
       ],
-      "parcelIds": [
-        "143206_4.0006.36/14",
-        "143206_4.0006.36/15"
-      ],
+      "parcelIds": [],
       "category": "I",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 2/2."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/2. Brak wiarygodnej odpowiedzi ULDK: 2 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/12833/2026",
@@ -4094,13 +4071,11 @@
       "parcelNumbers": [
         "4/4"
       ],
-      "parcelIds": [
-        "143206_4.0006.4/4"
-      ],
+      "parcelIds": [],
       "category": "I",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/10560/2026",
@@ -5357,13 +5332,11 @@
       "parcelNumbers": [
         "122/16"
       ],
-      "parcelIds": [
-        "143206_5.0016.122/16"
-      ],
+      "parcelIds": [],
       "category": "I",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/6476/2026",
@@ -6011,13 +5984,11 @@
       "parcelNumbers": [
         "202/5"
       ],
-      "parcelIds": [
-        "143206_5.0019.202/5"
-      ],
+      "parcelIds": [],
       "category": "I",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 1/1."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/1. Brak wiarygodnej odpowiedzi ULDK: 1 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/1166/2026",
