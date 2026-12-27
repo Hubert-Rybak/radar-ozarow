@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-26T10:36:26.623549Z",
+  "generatedAt": "2026-12-27T10:49:19.204798Z",
   "recordCount": 518,
-  "parcelCount": 918,
-  "matchedRecordCount": 419,
-  "partialRecordCount": 32,
-  "unresolvedRecordCount": 67,
-  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-26; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
+  "parcelCount": 907,
+  "matchedRecordCount": 417,
+  "partialRecordCount": 33,
+  "unresolvedRecordCount": 68,
+  "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-27; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne.",
   "warnings": [
     "Decyzja w CSV nie oznacza pozwolenia: eksport nie podaje wyniku rozstrzygnięcia. Wniosek i zgłoszenie są odrębnymi rodzajami wpisów.",
     "Powtarzające się wiersze działek połączono według identyfikatora systemowego GUNB; wniosek z odnotowaną decyzją to jeden wpis typu decyzja.",
     "CSV może zawierać błędy/nieaktualne numery działek; nie korygowano identyfikatorów według nazw miejscowości.",
     "Import obejmuje datę wpływu w wybranym zakresie, nie wszystkie decyzje wydane w tym okresie dla starszych wniosków; brak danych sprzed zakresu.",
     "W bieżącym wycinku CSV każdy wniosek ma odnotowaną decyzję; nie ma wpisów typu sam wniosek. Nie oznacza braku nierozpatrzonych wniosków w gminie — eksport CSV nie gwarantuje ich kompletności.",
-    "ULDK nie potwierdził 120 odwołań po ograniczonych próbach. Mogą to być zmienione działki, błędy CSV lub odpowiedzi usługi.",
+    "ULDK nie potwierdził 131 odwołań po ograniczonych próbach. Mogą to być zmienione działki, błędy CSV lub odpowiedzi usługi.",
     "Nieprawidłowe, obce lub niejednoznaczne odwołania katastralne: 40 wierszy CSV; zachowano wpisy wybrane po TERC bez zgadywania geometrii."
   ],
   "sources": [
@@ -31,25 +31,25 @@
     {
       "name": "GUNB permit",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_mazowieckie.zip",
-      "downloadedAt": "2026-12-26T10:20:23.199533Z",
-      "sha256": "598c9c06cf09572ea94e23f34aaae504d46df51ac90ce4f0a2d7a5d123a0d28b",
+      "downloadedAt": "2026-12-27T10:31:25.412581Z",
+      "sha256": "90bff1617af4445694ae0b6d2c12bace9d2c76e1101d9dbf30efc03a179916d1",
       "byteCount": 47273730,
-      "httpLastModified": "Fri, 25 Dec 2026 22:35:08 GMT",
-      "httpETag": "\"2d15702-6637cefb25599\""
+      "httpLastModified": "Sat, 26 Dec 2026 22:35:08 GMT",
+      "httpETag": "\"2d15702-663910d7ebaa2\""
     },
     {
       "name": "GUNB notification",
       "url": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_zgloszenia_2022_up.zip",
-      "downloadedAt": "2026-12-26T10:20:32.952350Z",
-      "sha256": "abf6895f86b645eaba2d602c843fbd1710e4ac3d1ef4ffa84c40841e26f84b32",
+      "downloadedAt": "2026-12-27T10:31:36.394672Z",
+      "sha256": "9af203e5327b6ef0d036d8ccd36b55670838885639515edab5606da2a321135a",
       "byteCount": 27060667,
-      "httpLastModified": "Fri, 25 Dec 2026 22:36:08 GMT",
-      "httpETag": "\"19ce9bb-6637cf34484d9\""
+      "httpLastModified": "Sat, 26 Dec 2026 22:36:05 GMT",
+      "httpETag": "\"19ce9bb-6639110e94d42\""
     }
   ],
   "dateRange": {
     "requestedStart": "2025-01-01",
-    "requestedEnd": "2026-12-26",
+    "requestedEnd": "2026-12-27",
     "actualStart": "2025-01-09",
     "actualEnd": "2026-11-27"
   },
@@ -114,14 +114,14 @@
   "geometryCoverage": {
     "candidateParcelCount": 1038,
     "attemptedParcelCount": 1038,
-    "confirmedParcelCount": 918,
-    "failedParcelCount": 120,
+    "confirmedParcelCount": 907,
+    "failedParcelCount": 131,
     "unattemptedParcelCount": 0,
     "strategy": "newest applications first; full exact-ID validation",
     "maxParcels": 0,
-    "reusedParcelCount": 918,
+    "reusedParcelCount": 907,
     "freshParcelCount": 0,
-    "downloadedAtStart": "2026-11-26T12:53:34.317453Z",
+    "downloadedAtStart": "2026-11-27T12:47:19.805853Z",
     "downloadedAtEnd": "2026-12-20T09:34:57.685968Z"
   },
   "cadastralRegions": [
@@ -402,10 +402,13 @@
     "143206_5.0003.5/4",
     "143206_5.0005.135/1",
     "143206_5.0005.158/2",
+    "143206_5.0005.193",
     "143206_5.0005.45/8",
     "143206_5.0005.49",
     "143206_5.0005.73/1",
     "143206_5.0005.78",
+    "143206_5.0005.97/2",
+    "143206_5.0005.97/4",
     "143206_5.0007.4",
     "143206_5.0009.167",
     "143206_5.0009.313",
@@ -417,6 +420,14 @@
     "143206_5.0011.48/5",
     "143206_5.0011.597",
     "143206_5.0011.9/7",
+    "143206_5.0012.1/20",
+    "143206_5.0012.102/1",
+    "143206_5.0012.151",
+    "143206_5.0012.153/2",
+    "143206_5.0012.154/8",
+    "143206_5.0012.155/6",
+    "143206_5.0012.2/1",
+    "143206_5.0012.293",
     "143206_5.0012.382/7",
     "143206_5.0012.567/8",
     "143206_5.0013.253/2",
@@ -481,5 +492,5 @@
     "rawSourceCacheShared": false,
     "maximumLossFraction": 0.2
   },
-  "publicEvidenceResponseCount": 964
+  "publicEvidenceResponseCount": 953
 }

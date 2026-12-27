@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T10:36:26.623549Z",
+  "generatedAt": "2026-12-27T10:49:19.204798Z",
   "source": {
     "name": "GUNB RWDZ",
     "url": "https://wyszukiwarka.gunb.gov.pl/pobranie.html",
-    "downloadedAt": "2026-12-26T10:20:32.952350Z",
-    "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-26; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne."
+    "downloadedAt": "2026-12-27T10:31:36.394672Z",
+    "coverage": "Cała gmina Ożarów Mazowiecki (miasto i obszar wiejski): daty wpływu 2025-01-01–2026-12-27; faktyczne wpisy 2025-01-09–2026-11-27. Wnioski/decyzje: CSV mazowieckie; zgłoszenia: CSV krajowy od 2022. Obrysy ze stanu ULDK podczas pobrania (cache do 30 dni), nie historyczne."
   },
   "records": [
     {
@@ -453,15 +453,12 @@
         "98/28"
       ],
       "parcelIds": [
-        "143206_5.0005.193",
-        "143206_5.0005.97/2",
-        "143206_5.0005.97/4",
         "143206_5.0005.98/28"
       ],
       "category": "XXVI",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_zgloszenia_2022_up.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 4/4."
+      "geometryStatus": "partial",
+      "geometryNote": "Potwierdzone obrysy ULDK: 1/4. Brak wiarygodnej odpowiedzi ULDK: 3 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/30984/2026",
@@ -1141,20 +1138,11 @@
         "2/1",
         "293"
       ],
-      "parcelIds": [
-        "143206_5.0012.1/20",
-        "143206_5.0012.102/1",
-        "143206_5.0012.151",
-        "143206_5.0012.153/2",
-        "143206_5.0012.154/8",
-        "143206_5.0012.155/6",
-        "143206_5.0012.2/1",
-        "143206_5.0012.293"
-      ],
+      "parcelIds": [],
       "category": "XXVI",
       "sourceUrl": "https://wyszukiwarka.gunb.gov.pl/pliki_pobranie/wynik_zgloszenia_2022_up.zip",
-      "geometryStatus": "matched",
-      "geometryNote": "Potwierdzone obrysy ULDK: 8/8."
+      "geometryStatus": "unresolved",
+      "geometryNote": "Potwierdzone obrysy ULDK: 0/8. Brak wiarygodnej odpowiedzi ULDK: 8 (możliwy podział działki, błąd źródła lub usługi)."
     },
     {
       "id": "permit:ST-MZ-OZ/WNIOSEK/27080/2026",
